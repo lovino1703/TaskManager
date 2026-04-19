@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Task Manager</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">Trang chủ</string>
+    <string name="nav_calendar">Lịch</string>
+    <string name="nav_statistics">Thống kê</string>
+    <string name="nav_settings">Cài đặt</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Quản lý công việc</string>
+    <string name="onboarding_desc_1">Tạo, phân loại và theo dõi tất cả công việc của bạn một cách dễ dàng với hệ thống ưu tiên thông minh.</string>
+
+    <string name="onboarding_title_2">Lịch trình trực quan</string>
+    <string name="onboarding_desc_2">Xem tổng quan công việc theo ngày, tuần, tháng trên giao diện lịch đẹp mắt và trực quan.</string>
+
+    <string name="onboarding_title_3">Thống kê hiệu suất</string>
+    <string name="onboarding_desc_3">Theo dõi tiến độ với biểu đồ thống kê chi tiết. Nhận thông báo nhắc nhở để không bỏ lỡ deadline.</string>
+
+    <!-- General -->
+    <string name="add_task">Thêm công việc</string>
+    <string name="edit_task">Sửa công việc</string>
+    <string name="delete_task">Xóa công việc</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="search">Tìm kiếm</string>
+    <string name="no_tasks">Không có công việc nào</string>
+
+    <!-- Priority -->
+    <string name="priority_high">Cao</string>
+    <string name="priority_medium">Trung bình</string>
+    <string name="priority_low">Thấp</string>
+
+    <!-- Status -->
+    <string name="status_in_progress">Đang làm</string>
+    <string name="status_completed">Đã xong</string>
+    <string name="status_overdue">Quá hạn</string>
+</resources>
